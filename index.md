@@ -7,6 +7,7 @@ A practice player for iPhone and iPad: change a song's pitch and speed, loop it,
 Questions, problems or ideas? Email tunetunerapp@gmail.com.
 
 FAQ
+
 **A song won't play?** Apple Music subscription songs are copy-protected and can't be used. Songs you own must be downloaded to your device first.
 
 **Recording doesn't work?** Open the Settings app, find tuneTuner, and turn on Microphone.
