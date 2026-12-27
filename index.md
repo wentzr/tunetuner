@@ -4,7 +4,7 @@ A practice player for iPhone and iPad: change a song's pitch and speed, loop it,
 
 ## Help And Contact
 
-Questions, problems or ideas? Email YOUR-EMAIL.
+Questions, problems or ideas? Email tunetunerapp@gmail.com.
 
 **A song won't play.** Apple Music subscription songs are copy-protected and can't be used. Songs you own must be downloaded to your device first.
 
